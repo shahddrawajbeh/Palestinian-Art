@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>إسماعيل شموط</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet">
+
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+
+
+
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Rakkas', cursive;
+            background-color: #E7E4D8;
+            color: #111;
+        }
+
+        /* تنسيق الزر */
+        #toggleView {
+            background-color: #3B141C;
+            color: #fff;
+            border: none;
+            padding: 4px 16px;  /* تقليل الحجم */
+            font-size: 14px;  /* حجم الخط أصغر */
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        #toggleView:hover {
+            background-color: #5a2a3d;  /* تأثير التمرير */
+        }
+        /* شريط التنقل */
+        nav {
+            background-color: #E7E4D8;
+            position: relative;
+            top: 0;
+            right: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 10px 30px;
+            display: flex;
+            justify-content: flex-end;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #3B141C;
+            font-size: 20px;
+            position: relative;
+        }
+
+        nav ul li a::after {
+            content: "";
+            position: absolute;
+            bottom: -5px;
+            right: 0;
+            width: 0;
+            height: 2px;
+            background-color: #3B141C;
+            transition: 0.3s ease;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+            left: 0;
+        }
+
+        header {
+            background: url('images/new/ismail/oil.jpg') center/cover no-repeat;
+            height: 100vh;
+            position: relative;
+        }
+
+        .header-text {
+            position: absolute;
+            top: 40px;
+            right: 40px;
+            color: #E7E4D8;
+            font-size: 80px;
+            font-family: 'Rakkas', cursive;
+        }
+
+
+        header h1 {
+            color: #E7E4D8;
+            font-size: 60px;
+            background-color: rgba(0,0,0,0.5);
+            padding: 20px 40px;
+            border-radius: 10px;
+        }
+
+        section {
+            padding: 80px 40px 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #3B141C;
+        }
+
+        .about, .exhibition {
+            font-size: 20px;
+            line-height: 1.8;
+        }
+
+        .exhibition-images {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .exhibition-images img {
+            width: 100%;
+            max-width: 48%;
+            border-radius: 10px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 36px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: flex-end;
+            }
+
+            .exhibition-images img {
+                max-width: 100%;
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#about">عن الفنان</a></li>
+        <li><a href="#gallery">الأعمال الفنية</a></li>
+        <li><a href="#contact">تواصل</a></li>
+    </ul>
+</nav>
+
+<header>
+    <div class="header-text">إسماعيل شموط</div>
+</header>
+
+
+<section id="about">
+    <h2 class="section-title">نبذة عن الفنان</h2>
+    <p class="about">
+
+        وُلد إسماعيل شموط عام 1930 في مدينة اللد بفلسطين. وعندما أظلمت عليهم نكبة عام 1948 أُجبر هو وعائلته على مغادرة منزلهم إثر الهجمات التي شنتها الجماعات اليهودية الصهيونية المسلحة على بلدتهم. وبعد قطع مسافة طويلة سيرًا على الأقدام استقروا في مخيم خان يونس للاجئين في قطاع غزة، حيث كان يعيش في ظل ظروف معيشية قاسية للغاية. وفي عام 1950 تمكن إسماعيل من السفر إلى القاهرة لدراسة الفنون، حيث حصل فيما بعد على منحة لدراسة الفنون الجميلة في أكاديمية الفنون الجميلة بروما. وبعدما أنهى دراسته بالأكاديمية انتقل للعيش في بيروت عام 1959، حيث تزوج زميلته الفلسطينية الفنانة تمام الأكحل التي تعرف عليها من كلية الفنون بالقاهرة (وُلدت تمام في عام 1935). عاش الاثنان وعملا في بيروت حتى عام 1983، ثم انتقلا إلى الكويت، ومنها إلى ألمانيا، واستقرا أخيرًا في عمَّان في عام 1994. وتُوفيّ شموط في 3 يوليو / تموز عام 2006.
+        شموط، الذي عايش بنفسه تجربة التهجير واللجوء ورافق لاحقًا ولادة الثورة الفلسطينية في الستينيات، أصبح منذ الأيام الأولى من حياته المهنية مع شريكته تمام الأكحل بمثابة "الوجه الفني" للنضال من أجل الحرية الفلسطينية. كما أنه اشتهر منذ فترة طويلة بأنه الرسام الحداثي الرائد في فلسطين، وذلك لأن تجربته التي كابدها من نهب للممتلكات وذكريات وطنه فلسطين الحبيبة، وأحلام العودة وكذلك كرامة وفخر شعبه، شكلت روح فنه بأكمله، فبساطة المواضيع التي كان يتناولها ومهاراته الفنية المتميزة جعلت أعماله تحظى بشعبية واسعة النطاق، مما ساهم في تشكيل الفن الفلسطيني الحديث بشكل كبير.
+    </p>
+</section>
+
+
+
+<section id="gallery">
+    <h2 class="section-title">الأعمال الفنية</h2>
+    <div class="gallery">
+        <button id="toggleView">عرض شرائح</button>
+
+
+
+
+
+        <img src="images/new/is1.jpg" alt="عمل 1">
+        <img src="images/new/is2.jpg" alt="عمل 2">
+        <img src="images/new/is3.jpg" alt="عمل 3">
+        <img src="images/new/is4.jpg" alt="عمل 4">
+        <img src="images/new/ismail/1.jpg" alt="عمل5">
+        <img src="images/new/ismail/2.jpg" alt="عمل2">
+        <img src="images/new/ismail/dd.jpg" alt="عمل 6">
+        <img src="images/new/ismail/4.jpg" alt="عمل 4">
+        <img src="images/new/ismail/children.jpg" alt="عمل 4">
+        <img src="images/new/ismail/ff.jpg" alt="عمل 4">
+        <img src="images/new/ismail/fff.jpg" alt="عمل 4">
+        <img src="images/new/ismail/friend.jpg" alt="عمل 4">
+        <img src="images/new/ismail/gg.jpg" alt="عمل 4">
+        <img src="images/new/ismail/hh.jpg" alt="عمل 4">
+        <img src="images/new/ismail/kk.jpg" alt="عمل 4">
+        <img src="images/new/ismail/lk.jpg" alt="عمل 4">
+        <img src="images/new/ismail/llll.jpg" alt="عمل 4">
+        <img src="images/new/ismail/mom.jpg" alt="عمل 4">
+        <img src="images/new/ismail/sun.jpg" alt="عمل 4">
+        <img src="images/new/ismail/jer.jpg" alt="عمل 4">
+        <img src="images/new/ismail/oil.jpg" alt="عمل 4">
+
+
+        <img src="images/new/ismail/5.jpg" alt="عمل 4">
+        <img src="images/new/ismail/11.jpg" alt="عمل 4">
+        <img src="images/new/ismail/12.jpg" alt="عمل 4">
+        <img src="images/new/ismail/13.jpg" alt="عمل 4">
+        <img src="images/new/ismail/14.jpg" alt="عمل 4">
+        <img src="images/new/ismail/16.jpg" alt="عمل 4">
+        <img src="images/new/ismail/17.jpg" alt="عمل 4">
+        <img src="images/new/ismail/18.jpg" alt="عمل 4">
+        <img src="images/new/ismail/19.jpg" alt="عمل 4">
+        <img src="images/new/ismail/20.jpg" alt="عمل 4">
+        <img src="images/new/ismail/21.jpg" alt="عمل 4">
+        <img src="images/new/ismail/22.jpg" alt="عمل 4">
+        <img src="images/new/ismail/23.jpg" alt="عمل 4">
+        <img src="images/new/ismail/24.jpg" alt="عمل 4">
+        <img src="images/new/ismail/25.jpg" alt="عمل 4">
+        <img src="images/new/ismail/26.jpg" alt="عمل 4">
+        <img src="images/new/ismail/27.jpg" alt="عمل 4">
+        <img src="images/new/ismail/28.jpg" alt="عمل 4">
+        <img src="images/new/ismail/29.jpg" alt="عمل 4">
+        <img src="images/new/ismail/30.jpg" alt="عمل 4">
+        <img src="images/new/ismail/31.jpg" alt="عمل 4">
+        <img src="images/new/ismail/32.jpg" alt="عمل 4">
+        <img src="images/new/ismail/33.jpg" alt="عمل 4">
+        <img src="images/new/ismail/34.jpg" alt="عمل 4">
+        <img src="images/new/ismail/35.jpg" alt="عمل 4">
+        <img src="images/new/ismail/36.jpg" alt="عمل 4">
+        <img src="images/new/ismail/37.jpg" alt="عمل 4">
+        <img src="images/new/ismail/38.jpg" alt="عمل 4">
+        <img src="images/new/ismail/39.jpg" alt="عمل 4">
+        <img src="images/new/ismail/40.jpg" alt="عمل 4">
+        <img src="images/new/ismail/41.jpg" alt="عمل 4">
+        <img src="images/new/ismail/42.jpg" alt="عمل 4">
+        <img src="images/new/ismail/43.jpg" alt="عمل 4">
+
+
+
+        <img src="images/new/ismail/44.jpg" alt="عمل 4">
+        <img src="images/new/ismail/45.jpg" alt="عمل 4">
+        <img src="images/new/ismail/46.jpg" alt="عمل 4">
+        <img src="images/new/ismail/47.jpg" alt="عمل 4">
+        <img src="images/new/ismail/48.jpg" alt="عمل 4">
+        <img src="images/new/ismail/49.jpg" alt="عمل 4">
+        <img src="images/new/ismail/50.jpg" alt="عمل 4">
+        <img src="images/new/ismail/51.jpg" alt="عمل 4">
+        <img src="images/new/ismail/52.jpg" alt="عمل 4">
+        <img src="images/new/ismail/53.jpg" alt="عمل 4">
+        <img src="images/new/ismail/54.jpg" alt="عمل 4">
+
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</section>
+<script>
+    const images = Array.from(document.querySelectorAll('#gallery .gallery img')).map(img => img.src);
+    let currentSlide = 0;
+    let slideshowInterval;
+
+    function startSlideshow() {
+        document.getElementById('slideshow').style.display = 'block';
+        currentSlide = 0;
+        showSlide(currentSlide);
+        slideshowInterval = setInterval(() => {
+            nextSlide();
+        }, 4000); // تغيير كل 4 ثواني
+    }
+
+    function stopSlideshow() {
+        clearInterval(slideshowInterval);
+        document.getElementById('slideshow').style.display = 'none';
+    }
+
+    function showSlide(index) {
+        const slideImage = document.getElementById('slideImage');
+        slideImage.src = images[index];
+    }
+
+    function nextSlide() {
+        currentSlide = (currentSlide + 1) % images.length;
+        showSlide(currentSlide);
+    }
+
+    function prevSlide() {
+        currentSlide = (currentSlide - 1 + images.length) % images.length;
+        showSlide(currentSlide);
+    }
+
+
+
+        // إعادة التوجيه إلى صفحة جديدة عند الضغط على الزر
+        document.getElementById('toggleView').addEventListener('click', function() {
+        window.location.href = 'showing.html'; // هنا تضع رابط الصفحة الجديدة
+    });
+
+
+</script>
+
+
+</body>
+</html>

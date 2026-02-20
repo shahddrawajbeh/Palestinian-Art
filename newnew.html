@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تاريخ وفن فلسطين</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #37000d;
+            color: #E7E4D8;
+            font-family: 'Rakkas', cursive;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .event-section {
+            display: flex;
+            flex-direction: row;
+            gap: 30px;
+            background-color: rgba(255,255,255,0.05);
+            padding: 20px;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+
+        .event, .art-impact {
+            width: 50%;
+        }
+
+        .event img, .art-impact img {
+            width: 100%;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .subtitle {
+            color: #fdd835;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .event-section {
+                flex-direction: column;
+            }
+            .event, .art-impact {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h1>محطات من التاريخ وتأثيرها على الفن الفلسطيني</h1>
+
+<div class="event-section">
+    <div class="event">
+        <div class="subtitle">1948 - النكبة</div>
+        <p>تهجّر أكثر من 750 ألف فلسطيني، وتحوّلت القرى إلى رماد. النكبة أصبحت لحظة مفصلية في الوعي الفلسطيني.</p>
+        <img src="images/nakba.jpg" alt="النكبة">
+    </div>
+    <div class="art-impact">
+        <div class="subtitle">كيف تأثر الفن؟</div>
+        <p>ظهرت أعمال إسماعيل شموط التي وثّقت رحلة اللجوء. أصبحت الأغاني مثل "راجعين" و"من سجن عكا" رموزًا للمقاومة.</p>
+        <img src="images/shammout-nakba.jpg" alt="لوحة لإسماعيل شموط">
+    </div>
+</div>
+
+<div class="event-section">
+    <div class="event">
+        <div class="subtitle">1987 - الانتفاضة الأولى</div>
+        <p>تفجرت الانتفاضة بالحجارة والمظاهرات. انتشر الوعي السياسي داخل الجيل الجديد.</p>
+        <img src="images/intifada.jpg" alt="الانتفاضة الأولى">
+    </div>
+    <div class="art-impact">
+        <div class="subtitle">كيف تأثر الفن؟</div>
+        <p>ظهرت رسوم الغرافيتي على الجدران، وازدهر الفن الشعبي كوسيلة تعبير. تأثرت الجداريات والرقصات بقصص النضال.</p>
+        <img src="images/intifada-art.jpg" alt="فن من الانتفاضة">
+    </div>
+</div>
+
+</body>
+</html>

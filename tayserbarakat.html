@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تيسير بركات</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Rakkas', cursive;
+            background-color: #E7E4D8;
+            color: #111;
+        }
+
+        /* شريط التنقل */
+        nav {
+            background-color: white;
+            position: relative;
+            top: 0;
+            right: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 10px 30px;
+            display: flex;
+            justify-content: flex-end;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #3B141C;
+            font-size: 20px;
+            position: relative;
+        }
+
+        nav ul li a::after {
+            content: "";
+            position: absolute;
+            bottom: -5px;
+            right: 0;
+            width: 0;
+            height: 2px;
+            background-color: #3B141C;
+            transition: 0.3s ease;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+            left: 0;
+        }
+
+        header {
+            background: url('images/new/tyser/background.jpg') center/cover no-repeat;
+            height: 100vh;
+            position: relative;
+        }
+
+        .header-text {
+            position: absolute;
+            top: 40px;
+            right: 40px;
+            color: #E7E4D8;
+            font-size: 80px;
+            font-family: 'Rakkas', cursive;
+        }
+
+
+        header h1 {
+            color: white;
+            font-size: 60px;
+            background-color: rgba(0,0,0,0.5);
+            padding: 20px 40px;
+            border-radius: 10px;
+        }
+
+        section {
+            padding: 80px 40px 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #3B141C;
+        }
+
+        /* تنسيق الزر */
+        #toggleView {
+            background-color: #3B141C;
+            color: #fff;
+            border: none;
+            padding: 4px 16px;  /* تقليل الحجم */
+            font-size: 14px;  /* حجم الخط أصغر */
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        #toggleView:hover {
+            background-color: #5a2a3d;  /* تأثير التمرير */
+        }
+        .about, .exhibition {
+            font-size: 20px;
+            line-height: 1.8;
+        }
+
+        .exhibition-images {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .exhibition-images img {
+            width: 100%;
+            max-width: 48%;
+            border-radius: 10px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 36px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: flex-end;
+            }
+
+            .exhibition-images img {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#about">عن الفنان</a></li>
+        <li><a href="#gallery">الأعمال الفنية</a></li>
+        <li><a href="#contact">تواصل</a></li>
+    </ul>
+</nav>
+
+<header>
+    <div class="header-text">تيسير بركات</div>
+</header>
+
+
+<section id="about">
+    <h2 class="section-title">نبذة عن الفنان</h2>
+    <p class="about">
+
+        فنان تشكيلي فلسطيني (مواليد مخيم جباليا – قطاع غزة عام 1959). حصل على بكالوريوس الفنون الجميلة من الإسكندرية عام 1983 – تخصص : التصوير
+
+        عضو في رابطة الفنانيين الفلسطينيين منذ عام 1984
+
+        يعتبر الفنان تيسير بركات أحد أهم الفنانين الذين أخرجتهم غزة بمشوار فني امتد على مدار ما يقارب الثلاثين عاماً. ولد في عام 1959 في مخيم جباليا، وهو يقيم في رام الله. وقد حصل على درجة البكالوريوس في الفنون الجميلة من جامعة حلوان. ومن الصعب بمكان أن نحصر قائمة معارضه، ولكن نذكر من بينها معرض بينالي ساو باولو الدولي عام 1997، ومعرض النمسا عام 2006، ودمشق عام 2010، وبينالي الإسكندرية عام 1989، وروما (1989-1996)، ومتحف الفن الحديث في ستوكهولم عام 1996، ومعرض مقر الأمم المتحدة في نيويورك عام 1997، ومعهد العالم العربي في باريس عام 2000، وبينالي الشارقة عام 2003، ومتحف الفنون المعاصرة في هيوستن بولاية تكساس، ودبي وغيرها الكثير.
+
+        وتمكن الفنان بركات بموهبته الفنية التي لا تشوبها شائبة وموهبته الحقيقية من تنفيذ تراكيب مؤثرة، تتشابك لوحاته بواقعه المتمثل في كونه ابن لاجئ وخاضع للاحتلال الإسرائيلي للأراضي الفلسطينية. ولكن برغم هذا الواقع المتجهم، إلا أنه لا يمكن اعتبار لوحاته خالية من الأمل أو اعتبارها مليئة باليأس؛ بل إن ما يهمه هو السرد، أن يخبرنا عن قصته أو قصة شعبه من خلال فنه. ومن الأمثلة الرمزية على هذا هو ما نراه في عمله “حياة في صندوق” والذي يمكن استعراضه من خلال المقابلة التي أجراها موقع الحوش ليخبرنا بالقصة القابعة وراء عمله هذا.
+
+    </p>
+</section>
+
+<section id="gallery">
+    <h2 class="section-title">الأعمال الفنية</h2>
+    <div class="gallery">
+
+
+        <button id="toggleView">عرض شرائح</button>
+
+
+
+
+        <img src="images/new/tyser/1.jpg" alt="عمل 1">
+        <img src="images/new/tyser/2.jpg" alt="عمل 2">
+        <img src="images/new/tyser/3.jpg" alt="عمل 3">
+        <img src="images/new/tyser/4.jpg" alt="عمل 4">
+        <img src="images/new/tyser/5.jpg" alt="عمل5">
+        <img src="images/new/tyser/6.jpg" alt="عمل2">
+        <img src="images/new/tyser/7.jpg" alt="عمل 6">
+        <img src="images/new/tyser/8.jpg" alt="عمل 4">
+        <img src="images/new/tyser/9.jpg" alt="عمل 4">
+        <img src="images/new/tyser/10.jpg" alt="عمل 4">
+        <img src="images/new/tyser/11.jpg" alt="عمل 4">
+        <img src="images/new/tyser/12.jpg" alt="عمل 4">
+
+
+
+
+
+
+
+
+
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">للتواصل</h2>
+    <p>راسلنا عبر البريد الإلكتروني: info@shammout.com</p>
+</section>
+<script>
+
+
+    // إعادة التوجيه إلى صفحة جديدة عند الضغط على الزر
+    document.getElementById('toggleView').addEventListener('click', function() {
+        window.location.href = 'tyshowing.html'; // هنا تضع رابط الصفحة الجديدة
+    });
+</script>
+
+</body>
+</html>

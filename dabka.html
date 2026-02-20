@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>الدبكة الفلسطينية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet" />
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Rakkas', cursive;
+            background-color: #E7E4D8;
+            color: #222;
+        }
+
+        .hero {
+            position: relative;
+            background-image: url('images/alma.jpg'); /* صورة الدبكة */
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            color: #E7E4D8;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            text-align: right;
+            padding: 0 40px;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0; right: 0; bottom: 0; left: 0;
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 600px;
+        }
+
+        .hero-content h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .hero-content p {
+            font-size: 30px;
+            margin-top: 0;
+        }
+
+        .section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+            line-height: 1.8;
+            font-size: 24px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .gallery img {
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        ul {
+            font-size: 22px;
+            line-height: 2;
+        }
+    </style>
+</head>
+<body>
+
+<!-- قسم البداية -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>الدبكة الفلسطينية</h1>
+        <p>رقصة تُحيي التراث وتوحد الصفوف</p>
+    </div>
+</section>
+
+<!-- مقدمة -->
+<div class="section">
+    <h2>عن الدبكة</h2>
+    <p>
+        الدبكة الفلسطينية هي رقصة شعبية تراثية تُمارس في المناسبات والأفراح، وتمثل روح الجماعة والانتماء. تتكون من صفوف متماسكة من الراقصين الذين يؤدون حركات متناسقة بالأقدام على إيقاع الطبول والموسيقى التراثية.
+        هي ليست مجرد رقصة، بل وسيلة للتعبير عن الفرح، والصمود، والهوية الفلسطينية المتجذرة.
+    </p>
+</div>
+
+<!-- أنواع الدبكات -->
+<div class="section">
+    <h2 style="text-align: center;">أنواع الدبكة</h2>
+    <ul>
+        <li><strong>الدبكة الشعبية:</strong> تُؤدى في القرى والأعراس، وتتميز بالإيقاع السريع.</li>
+        <li><strong>دبكة الشمال:</strong> تنتشر في شمال فلسطين وتتميز بخطوات دقيقة وتماسك الصف.</li>
+        <li><strong>الدبكة الحرة (الدبكة الرجالية):</strong> غالباً ما تكون فردية يتوسط فيها الشاب الصف ويؤدي حركات استعراضية.</li>
+    </ul>
+</div>
+
+<!-- معرض الصور -->
+<div class="section">
+    <h2 style="text-align: center;">مشاهد من الدبكة الفلسطينية</h2>
+    <div class="gallery">
+        <img src="images/n.jpg" alt="دبكة 1" />
+        <img src="images/n1.jpg" alt="دبكة 2" />
+        <img src="images/n1.jpg" alt="دبكة 3" />
+    </div>
+</div>
+
+</body>
+</html>

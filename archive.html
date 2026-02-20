@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نبذة عن التاريخ الفلسطيني</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Maven+Pro&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <style>
+        .site-title {
+            font-family: 'Rakkas', cursive;
+        }
+
+        body {
+            background-color: #37000d;
+            font-family: 'Rakkas', cursive;
+            color: #E7E4D8;
+            margin: 0;
+            padding: 0;
+
+
+        }
+
+        h1 {
+            text-align: center;
+            margin: 40px 0;
+            font-family: 'Rakkas', cursive;
+        }
+        .home-button {
+            position: fixed;
+            top: 20px;
+            left: 20px; /* because RTL layout */
+            background-color: #37000d;
+            color: beige;
+            padding: 10px 18px;
+            border-radius: 25px;
+            font-weight: bold;
+            text-decoration: none;
+            font-family: 'Rakkas', cursive;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            transition: background-color 0.3s ease;
+            z-index: 1000;
+        }
+
+        .home-button:hover {
+            background-color: #bfb5b2;
+            color: beige;
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px 0;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background-color: #E7E4D8;
+            top: 0;
+            bottom: 0;
+            right: 50%;
+            margin-right: -3px;
+        }
+
+        .entry {
+            padding: 10px 20px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+
+        .entry.right {
+            margin-right: 50%;
+            text-align: right;
+        }
+
+        .entry.left {
+            margin-left: 50%;
+            text-align: right;
+        }
+
+        .entry::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: -10px;
+            background-color: #E7E4D8;
+            border: 4px solid #37000d;
+            top: 30px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .entry.right::after {
+            left: -10px;
+        }
+
+        .entry .content {
+            padding: 15px;
+            background-color: rgba(231, 228, 216, 0.05);
+            border: 1px solid rgba(231, 228, 216, 0.2);
+            border-radius: 8px;
+        }
+
+        .entry h3 {
+            margin-top: 0;
+            color: #E7E4D8;
+        }
+
+        .entry img {
+            width: 100%;
+            margin-top: 10px;
+            border-radius: 6px;
+        }
+
+        @media screen and (max-width: 768px) {
+            .entry, .entry.right, .entry.left {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+
+            .timeline::after {
+                right: 30px;
+            }
+
+            .entry.right::after, .entry.left::after {
+                right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+<a href="home.html" class="home-button">الصفحة الرئيسية</a>
+<h1>نبذة عن التاريخ الفلسطيني</h1>
+
+<div class="timeline">
+    <div class="entry left" data-aos="fade-right">
+        <div class="content">
+            <h3>1936 - الثورة الكبرى</h3>
+            <p> انطلقت الثورة ضد الاستعمار البريطاني، وشهدت احتجاجات شعبية وتمرداً مسلحاً. شكلت بداية التحرك الوطني الفلسطيني المنظم.</p>
+            <img src="images/1936.jpg" alt="ثورة 1936">
+        </div>
+    </div>
+
+    <div class="entry right" data-aos="fade-left">
+        <div class="content">
+            <h3>1948 - النكبة</h3>
+            <p>تهجّر أكثر من 750 ألف فلسطيني، ودُمرت مئات القرى. أصبحت النكبة رمزاً لفقدان الأرض وبداية الشتات الفلسطيني.</p>
+            <img src="images/1948.jpg" alt="النكبة">
+        </div>
+    </div>
+
+    <div class="entry left" data-aos="fade-right">
+        <div class="content">
+            <h3>1967 - النكسة</h3>
+            <p>احتلت إسرائيل القدس والضفة وغزة. تصاعد القمع، وبدأت مرحلة جديدة من الاحتلال الطويل والتهجير الداخلي.</p>
+            <img src="images/1967.jpg" alt="النكسة">
+        </div>
+    </div>
+
+    <div class="entry right" data-aos="fade-left">
+        <div class="content">
+            <h3>الثمانينات - المخيمات والانتفاضة الأولى</h3>
+            <p>تفجرت الانتفاضة الأولى بالحجارة والمظاهرات، وشكّلت نقلة في نضال الشعب داخل المخيمات والمدن المحتلة.</p>
+            <img src="images/intifada.jpg" alt="الانتفاضة الأولى">
+        </div>
+    </div>
+
+    <div class="entry left" data-aos="fade-right">
+        <div class="content">
+            <h3>1993 - اتفاق أوسلو</h3>
+            <p>وقّعت منظمة التحرير اتفاق أوسلو مع إسرائيل، مما أدى لتأسيس السلطة الفلسطينية، وسط جدل شعبي واسع.</p>
+            <img src="images/1993.jpg" alt="أوسلو">
+        </div>
+    </div>
+
+    <div class="entry right" data-aos="fade-left">
+        <div class="content">
+            <h3>2000 - الانتفاضة الثانية</h3>
+            <p>شهدت فلسطين موجة مقاومة جديدة بعد اقتحام الأقصى، وتعرضت المدن لهجمات عسكرية عنيفة واعتقالات واسعة.</p>
+            <img src="images/2000.jpg" alt="الانتفاضة الثانية">
+        </div>
+    </div>
+
+    <div class="entry left" data-aos="fade-right">
+        <div class="content">
+            <h3>2008-2023 - حروب غزة</h3>
+            <p>تعرض قطاع غزة لعدة حروب مدمرة خلفت مئات آلاف الشهداء وما زالت مستمرة حتى يومنا هذا تحت صمت عالمي مخيف.</p>
+            <img src="images/gaza2.jpg" alt="غزة">
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+
+</body>
+</html>

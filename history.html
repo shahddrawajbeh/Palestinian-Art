@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الفنانون</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      direction: rtl;
+      text-align: center;
+      background-color: #fff;
+    }
+
+    header {
+      padding: 20px 0;
+    }
+
+    .filter {
+      margin-bottom: 10px;
+    }
+
+    .filter span {
+      margin: 0 10px;
+      cursor: default;
+      font-size: 18px;
+      color: #555;
+    }
+
+    .filter .active {
+      font-weight: bold;
+      border-bottom: 2px solid black;
+      color: #000;
+    }
+
+    .timeline {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px 0;
+      border-top: 1px solid #ccc;
+      border-bottom: 1px solid #ccc;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+
+    .timeline span {
+      font-size: 18px;
+      padding: 5px;
+      min-width: 50px;
+      color: #444;
+    }
+
+    .timeline .selected {
+      font-weight: bold;
+      border-bottom: 2px solid black;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>الفنانون</h1>
+  <nav class="filter">
+    <span>الكل</span>
+    <span>أ-ي</span>
+    <span class="active">الزمن</span>
+  </nav>
+</header>
+
+<div class="timeline">
+  <span>٥٠٠</span>
+  <span>١٠٠٠</span>
+  <span>١٥٠٠</span>
+  <span>١٧٠٠</span>
+  <span class="selected">١٨٠٠</span>
+  <span>١٨٥٠</span>
+  <span>١٩٠٠</span>
+  <span>١٩٢٠</span>
+  <span>١٩٤٠</span>
+  <span>١٩٦٠</span>
+</div>
+
+</body>
+</html>

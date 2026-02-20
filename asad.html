@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>إسماعيل شموط</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Rakkas', cursive;
+            background-color: #E7E4D8;
+            color: #111;
+        }
+
+        /* شريط التنقل */
+        nav {
+            background-color: #E7E4D8;
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 10px 30px;
+            display: flex;
+            justify-content: flex-end;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #3B141C;
+            font-size: 20px;
+            position: relative;
+        }
+
+        nav ul li a::after {
+            content: "";
+            position: absolute;
+            bottom: -5px;
+            right: 0;
+            width: 0;
+            height: 2px;
+            background-color: #3B141C;
+            transition: 0.3s ease;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+            left: 0;
+        }
+
+        header {
+            background: url('images/new/ismail/oil.jpg') center/cover no-repeat;
+            height: 100vh;
+            position: relative;
+        }
+
+        .header-text {
+            position: absolute;
+            top: 40px;
+            right: 40px;
+            color: #E7E4D8;
+            font-size: 80px;
+            font-family: 'Rakkas', cursive;
+        }
+
+
+        header h1 {
+            color: #E7E4D8;
+            font-size: 60px;
+            background-color: rgba(0,0,0,0.5);
+            padding: 20px 40px;
+            border-radius: 10px;
+        }
+
+        section {
+            padding: 80px 40px 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #3B141C;
+        }
+
+        .about, .exhibition {
+            font-size: 20px;
+            line-height: 1.8;
+        }
+
+        .exhibition-images {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .exhibition-images img {
+            width: 100%;
+            max-width: 48%;
+            border-radius: 10px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 36px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: flex-end;
+            }
+
+            .exhibition-images img {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#about">عن الفنان</a></li>
+        <li><a href="#exhibition">المعرض</a></li>
+        <li><a href="#gallery">الأعمال الفنية</a></li>
+        <li><a href="#contact">تواصل</a></li>
+    </ul>
+</nav>
+
+<header>
+    <div class="header-text">إسماعيل شموط</div>
+</header>
+
+
+<section id="about">
+    <h2 class="section-title">نبذة عن الفنان</h2>
+    <p class="about">
+
+        هو فنان وشاعر فلسطيني وُلد في شفا عمرو. درس الفن في جامعة حيفا، حيث نال درجة البكالوريوس عام 1980، ثم حصل على درجة الماجستير عام 1983. ونال درجة الدكتوراه، وفي عام 2018 حصل على لقب بروفيسور. نظم مهرجان مركز التراث الفلسطيني في الطيبة عام 1986، وعمل محاضر زائر في جامعة حيفا عام 2014. نشر العديد من المقالات والدراسات في الصحف العربية المحلية.
+
+        أصدر عدة مجموعات شعرية منها: "تحت أقدام المصير المر" عام 1975، و"موسم الهمسات" عام 1978، و"قصائد سوقية" عام 1979. نال العديد من الجوائز الفنية والتقديرية    </p>
+</section>
+
+<section id="exhibition">
+    <h2 class="section-title">معرض فني </h2>
+    <p class="exhibition">
+
+        أُقيم أول معرض له في قطاع غزة في عام 1953، والذي عرض فيه تحفته الأيقونية الشهيرة "إلى أين؟". ومنذ ذلك الحين عُرضت أعماله الفنية في أماكن مختلفة في جميع أنحاء العالم، بما في ذلك المتاحف الشهيرة والمعارض الفنية في أوروبا والشرق الأوسط.
+    </p>
+    <div class="exhibition-images">
+        <img src="images/new/maarad1.jpg" alt="معرض 1">
+        <img src="images/new/maraad2.jpg" alt="معرض 2">
+    </div>
+</section>
+
+<section id="gallery">
+    <h2 class="section-title">الأعمال الفنية</h2>
+    <div class="gallery">
+        <img src="images/new/assad/11.jpg" alt="عمل 1">
+        <img src="images/new/assad/22.jpg" alt="عمل 2">
+        <img src="images/new/assad/33.jpg" alt="عمل 3">
+        <img src="images/new/assad/44.jpg" alt="عمل 4">
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">للتواصل</h2>
+    <p>راسلنا عبر البريد الإلكتروني: info@shammout.com</p>
+</section>
+
+</body>
+</html>

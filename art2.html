@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>صفحة الفنانين</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --background-dark: #E7E4D8;
+            --text-light: rgb(55, 0, 13);
+            --text-lighter: #37000d;
+            --spacing-s: 8px;
+            --spacing-m: 16px;
+            --spacing-l: 24px;
+            --spacing-xl: 32px;
+            --spacing-xxl: 64px;
+            --width-container: 1200px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--background-dark);
+            font-family: 'Rakkas', sans-serif;
+            padding: 20px;
+        }
+
+        nav {
+            width: 100%;
+            background-color: #E7E4D8;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgb(245, 245, 220);
+            margin-bottom: 30px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 10px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-light);
+            font-size: 18px;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            background-color: #3B141C;
+            color: #fff;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 36px;
+            color: var(--text-lighter);
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: var(--spacing-l);
+            max-width: var(--width-container);
+            margin: auto;
+        }
+
+        .card {
+            position: relative;
+            list-style: none;
+            overflow: hidden;
+            border-radius: var(--spacing-l);
+            box-shadow: 0 4px 12px rgb(245, 245, 220);
+            background: #fff;
+            cursor: pointer;
+            text-align: right;
+        }
+
+        .card:before {
+            content: '';
+            display: block;
+            padding-bottom: 150%;
+        }
+
+
+        .card__background {
+            background-size: cover;
+            background-position: center;
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            filter: brightness(0.7);
+            transition: transform 0.3s ease, filter 0.3s ease;
+        }
+
+        .card:hover .card__background {
+            transform: scale(1.05);
+        }
+
+        .card__content {
+            position: absolute;
+            top: 0;
+            right: 0;
+            padding: var(--spacing-l);
+            color: #fff;
+        }
+
+        .card__category {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: var(--spacing-s);
+        }
+
+
+        .card__heading {
+            font-size: 1.6rem;
+            text-shadow: 2px 2px 10px rgb(55, 0, 13);
+            line-height: 1.4;
+        }
+        .card__background {
+            background-size: cover;
+            background-position: center;
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            filter: brightness(1.2) saturate(1.2) contrast(1.1); /* هنا تم تعديل الفلتر */
+            transition: transform 0.3s ease, filter 0.3s ease;
+        }
+
+
+        .card:hover .card__background {
+            transform: scale(1.05) translateZ(0);
+        }
+
+        .card-grid:hover > .card:not(:hover) .card__background {
+            filter: blur(4px) brightness(1.1);
+            transition: filter 0.3s ease;
+        }
+
+
+
+        @media (max-width: 600px) {
+            .card-grid {
+                grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="home.html">الصفحة الرئيسية</a></li>
+        <li><a href="art2.html">الفنانون</a></li>
+        <li><a href="#artworks">الأعمال الفنية</a></li>
+        <li><a href="typesarts.html">أنواع الفن الفلسطيني</a></li>
+        <li><a href="#about">عن موقعنا</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+    </ul>
+</nav>
+
+<h1>الفنانون الفلسطينيون</h1>
+
+<div class="card-grid">
+    <a class="card" href="ismail.html">
+        <div class="card__background" style="background-image: url('images/new/ismail_Shammout.jpg');"></div>
+        <div class="card__content">
+            <p class="card__category">فنان تشكيلي</p>
+            <h3 class="card__heading">اسماعيل شموط</h3>
+        </div>
+    </a>
+    <a class="card" href="hani.html">
+        <div class="card__background" style="background-image: url('images/hani.jpeg');"></div>
+        <div class="card__content">
+            <p class="card__category">فنان </p>
+            <h3 class="card__heading">هاني زعرب</h3>
+        </div>
+    </a>
+    <a class="card" href="suliman.html">
+        <div class="card__background" style="background-image: url('images/new/suliman/profle.jpg');"></div>
+        <div class="card__content">
+            <p class="card__category">فنان تشكيلي ونحات</p>
+            <h3 class="card__heading">سليمان منصور</h3>
+        </div>
+    </a>
+
+    <a class="card" href="ibrahimnobani.html">
+        <div class="card__background" style="background-image: url('images/ibra.jpg');"></div>
+        <div class="card__content">
+            <p class="card__category">فنان تشكيلي</p>
+            <h3 class="card__heading">ابراهيم نوباني</h3>
+        </div>
+    </a>
+    <a class="card" href="ibrahim2.html">
+        <div class="card__background" style="background-image: url('images/ibrra.jpg');"></div>
+        <div class="card__content">
+            <p class="card__category">فنان تشكيلي</p>
+            <h3 class="card__heading">ابراهيم هزيمة</h3>
+        </div>
+    </a>
+    <a class="card" href="tayserbarakat.html">
+        <div class="card__background" style="background-image: url('images/new/tyser/tayserr.jpg');"></div>
+        <div class="card__content">
+            <p class="card__category">فنان تشكيلي</p>
+            <h3 class="card__heading">تيسير بركات</h3>
+        </div>
+    </a>
+    <a class="card" href="tamam.html">
+        <div class="card__background" style="background-image: url('images/new/tamam/profile.jpg');"></div>
+        <div class="card__content">
+            <p class="card__category">فنانة تشكيلية</p>
+            <h3 class="card__heading">تمام الاكحل</h3>
+        </div>
+    </a>
+    <a class="card" href="fathi.html">
+        <div class="card__background" style="background-image: url('images/fathi.jpg');"></div>
+        <div class="card__content">
+            <p class="card__category">فنان تشكيلي ونحات</p>
+            <h3 class="card__heading">فتحي الغبن</h3>
+        </div>
+    </a>
+    <a class="card" href="nabilana.html">
+        <div class="card__background" style="background-image: url('images/nabil.jpg');"></div>
+        <div class="card__content">
+            <p class="card__category">فنان تشكيلي ونحات</p>
+            <h3 class="card__heading">نبيل عناني</h3>
+        </div>
+    </a>
+    <a class="card" href="kamel.html">
+        <div class="card__background" style="background-image: url('images/kamel.jpg');"></div>
+        <div class="card__content">
+            <p class="card__category">فنان تشكيلي</p>
+            <h3 class="card__heading">كامل المغني</h3>
+        </div>
+    </a>
+
+
+    <a class="card" href="iss2.html">
+        <div class="card__background" style="background-image: url('images/isma.jpg');"></div>
+        <div class="card__content">
+            <p class="card__category">فنان تشكيلي</p>
+            <h3 class="card__heading">اسماعيل عاشور</h3>
+        </div>
+    </a>
+    <a class="card" href="jomana.html">
+        <div class="card__background" style="background-image: url('images/jomana.jpg');"></div>
+        <div class="card__content">
+            <p class="card__category">فنان تشكيلية ونحاتة</p>
+            <h3 class="card__heading">جمانة الحسيني</h3>
+        </div>
+    </a>
+
+
+</div>
+
+</body>
+</html>

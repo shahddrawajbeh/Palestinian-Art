@@ -1,0 +1,31 @@
+<?php
+// إعدادات الاتصال بقاعدة البيانات
+$servername = "localhost";
+$username = "root";
+$password = "";
+$dbname = "artdatabase";  // اسم قاعدة البيانات الخاصة بك
+
+// الاتصال بقاعدة البيانات
+$conn = new mysqli($servername, $username, $password, $dbname);
+
+// تحقق إذا كان الاتصال ناجحًا
+if ($conn->connect_error) {
+die("فشل الاتصال: " . $conn->connect_error);
+}
+
+// استعلام لعدد الزوار الإجمالي
+$sql_count = "SELECT COUNT(*) AS total_visits FROM site_visits";
+$result = $conn->query($sql_count);
+
+// التحقق إذا تم العثور على نتائج
+if ($result->num_rows > 0) {
+$row = $result->fetch_assoc();
+$total_visits = $row['total_visits'];
+echo "عدد الزوار الإجمالي: " . $total_visits . "<br>";
+} else {
+echo "لم يتم العثور على أي زيارات.<br>";
+}
+
+// إغلاق الاتصال بقاعدة البيانات
+$conn->close();
+?>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>ارسم أو حمّل فنك الفلسطيني</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet">
+    <style>
+        body {
+            direction: rtl;
+            background: #E7E4D8;
+            font-family: 'Rakkas', cursive;
+            text-align: center;
+            padding: 20px;
+        }
+        h1, h2 {
+            color: #4e342e;
+        }
+        canvas {
+            border: 2px solid #4e342e;
+            background-color: #fff;
+            border-radius: 10px;
+        }
+        .buttons, .tools {
+            margin-top: 15px;
+        }
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            background-color: #37000d;
+            color: #fff;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #37000d;
+        }
+        input[type="file"], input[type="color"], input[type="range"] {
+            margin-top: 10px;
+        }
+        label {
+            margin: 0 10px;
+        }
+        .message {
+            margin-top: 20px;
+            color: green;
+            font-weight: bold;
+        }
+        .home-button {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background-color: #37000d;
+            color: beige;
+            padding: 10px 18px;
+            border-radius: 25px;
+            font-weight: bold;
+            text-decoration: none;
+            font-family: 'Rakkas', cursive;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            transition: background-color 0.3s ease;
+            z-index: 1000;
+        }
+        .home-button:hover {
+            background-color: #bfb5b2;
+            color: beige;
+        }
+    </style>
+</head>
+<body>
+<a href="test.php" class="home-button">الصفحة الرئيسية</a>
+
+<h1> ارسم أو حمّل فنّك </h1>
+
+<canvas id="canvas" width="600" height="400"></canvas>
+
+<div class="tools">
+    <label>اللون: <input type="color" id="colorPicker" value="#222222"></label>
+    <label>حجم الفرشاة: <input type="range" id="brushSize" min="1" max="20" value="3"></label>
+    <label>لون الخلفية: <input type="color" id="bgColorPicker" value="#ffffff"></label>
+</div>
+
+<div class="buttons">
+    <button onclick="clearCanvas()">🧹 مسح</button>
+    <button onclick="saveDrawing()">💾 حفظ الرسم</button>
+    <button onclick="useEraser()">🧽 ممحاة</button>
+</div>
+
+<hr style="margin: 30px 0;">
+
+<h2>📤 أو حمّل صورة لوحتك من جهازك</h2>
+<form action="upload_file.php" method="post" enctype="multipart/form-data">
+    <input type="file" name="imageFile" accept="image/*" required>
+    <br><br>
+    <button type="submit">رفع الصورة</button>
+</form>
+
+<div class="message" id="message"></div>
+
+<script>
+    const canvas = document.getElementById('canvas');
+    const ctx = canvas.getContext('2d');
+    let painting = false;
+
+    let currentColor = document.getElementById('colorPicker').value;
+    let brushSize = document.getElementById('brushSize').value;
+    let bgColor = document.getElementById('bgColorPicker').value;
+
+    // تعيين لون الخلفية عند التحميل
+    ctx.fillStyle = bgColor;
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    document.getElementById('colorPicker').addEventListener('input', e => {
+        currentColor = e.target.value;
+    });
+
+    document.getElementById('brushSize').addEventListener('input', e => {
+        brushSize = e.target.value;
+    });
+
+    document.getElementById('bgColorPicker').addEventListener('input', e => {
+        bgColor = e.target.value;
+        // تغيير لون الخلفية
+        ctx.fillStyle = bgColor;
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+    });
+
+    canvas.addEventListener('mousedown', () => { painting = true; ctx.beginPath(); });
+    canvas.addEventListener('mouseup', () => { painting = false; ctx.beginPath(); });
+    canvas.addEventListener('mouseout', () => { painting = false; });
+    canvas.addEventListener('mousemove', draw);
+
+    function draw(e) {
+        if (!painting) return;
+        const rect = canvas.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        ctx.lineWidth = brushSize;
+        ctx.lineCap = 'round';
+        ctx.strokeStyle = currentColor;
+
+        ctx.lineTo(x, y);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.moveTo(x, y);
+    }
+
+    function clearCanvas() {
+        ctx.fillStyle = bgColor;
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+    }
+
+    function saveDrawing() {
+        const dataURL = canvas.toDataURL('image/png');
+        const formData = new FormData();
+        formData.append('imageData', dataURL);
+
+        fetch('upload.php', {
+            method: 'POST',
+            body: formData
+        })
+            .then(res => res.json())
+            .then(data => {
+                document.getElementById('message').innerText = data.message;
+            })
+            .catch(err => {
+                document.getElementById('message').innerText = 'حدث خطأ أثناء الحفظ.';
+            });
+    }
+
+
+    function useEraser() {
+        currentColor = bgColor;
+    }
+</script>
+
+</body>
+</html>

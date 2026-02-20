@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>إدارة الفنانين</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --background-dark: #E7E4D8;
+            --text-light: rgb(55, 0, 13);
+            --text-lighter: #37000d;
+            --spacing-s: 8px;
+            --spacing-m: 16px;
+            --spacing-l: 24px;
+            --spacing-xl: 32px;
+            --spacing-xxl: 64px;
+            --width-container: 1200px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--background-dark);
+            font-family: 'Rakkas', sans-serif;
+            padding: 20px;
+        }
+
+        nav {
+            width: 100%;
+            background-color: #E7E4D8;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgb(245, 245, 220);
+            margin-bottom: 30px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 10px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-light);
+            font-size: 18px;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            background-color: #3B141C;
+            color: #fff;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 36px;
+            color: var(--text-lighter);
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: var(--spacing-l);
+            max-width: var(--width-container);
+            margin: auto;
+        }
+
+        .card {
+            position: relative;
+            list-style: none;
+            overflow: hidden;
+            border-radius: var(--spacing-l);
+            box-shadow: 0 4px 12px rgb(245, 245, 220);
+            background: #fff;
+            cursor: pointer;
+            text-align: right;
+        }
+
+        .card:before {
+            content: '';
+            display: block;
+            padding-bottom: 150%;
+        }
+
+        .card__background {
+            background-size: cover;
+            background-position: center;
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            filter: brightness(1.2) saturate(1.2) contrast(1.1);
+            transition: transform 0.3s ease, filter 0.3s ease;
+        }
+
+        .card:hover .card__background {
+            transform: scale(1.05);
+        }
+
+        .card__content {
+            position: absolute;
+            top: 0;
+            right: 0;
+            padding: var(--spacing-l);
+            color: #fff;
+        }
+
+        .card__category {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: var(--spacing-s);
+        }
+
+        .card__heading {
+            font-size: 1.6rem;
+            text-shadow: 2px 2px 10px rgb(55, 0, 13);
+            line-height: 1.4;
+        }
+
+        /* Styling for Admin Actions */
+        .admin-actions {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .admin-actions button {
+            padding: 10px 20px;
+            font-size: 18px;
+            border: none;
+            background-color: #3B141C;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            border-radius: 5px;
+        }
+
+        .admin-actions button:hover {
+            background-color: #5B1A2A;
+        }
+
+        .admin-form {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-m);
+            max-width: 500px;
+            margin: auto;
+            background-color: white;
+            padding: var(--spacing-xl);
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgb(245, 245, 220);
+        }
+
+        .admin-form input, .admin-form select, .admin-form button {
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .admin-form button {
+            background-color: #3B141C;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .admin-form button:hover {
+            background-color: #5B1A2A;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .card-grid {
+                grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            }
+        }
+
+         .success-message {
+             display: none;
+             background-color: #28a745;
+             color: white;
+             padding: 20px;
+             margin-top: 20px;
+             text-align: center;
+             border-radius: 5px;
+             font-size: 18px;
+         }
+
+
+
+    </style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="admins.html">الصفحة الرئيسية</a></li>
+        <li><a href="search-artists.php">بحث عن فنان</a></li>
+    </ul>
+</nav>
+
+<h1></h1>
+
+
+<!-- Example of Admin Form to Add New Artist -->
+<!-- نموذج إدارة الفنانين -->
+<div class="admin-form">
+    <h3 style="text-align: center; color: var(--text-lighter); font-size: 24px;">إضافة فنان جديد</h3>
+
+    <form action="add-artist-action.php" method="POST" enctype="multipart/form-data" onsubmit="handleFormSubmit(event)">
+
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+
+            <label for="artist-name">اسم الفنان</label>
+            <input type="text" id="artist-name" name="artist-name" required>
+
+            <label for="artist-category">الفئة</label>
+            <select id="artist-category" name="artist-category" required>
+                <option value="فنان تشكيلي">فنان تشكيلي</option>
+                <option value="فنان نحات">فنان نحات</option>
+                <option value="فنان موسيقي">فنان موسيقي</option>
+                <option value="فنانة تشكيلية">فنانة تشكيلية</option>
+            </select>
+
+            <label for="artist-bio">السيرة الذاتية</label>
+            <textarea id="artist-bio" name="artist-bio" rows="5" required></textarea>
+
+            <label for="artist-image">صورة الفنان</label>
+            <input type="file" id="artist-image" name="artist-image" accept="image/*" required>
+
+            <button type="submit" style="margin-top: 15px;">إضافة</button>
+        </div>
+
+    </form>
+</div>
+
+
+
+<script>
+
+        const searchInput = document.getElementById("searchInput");
+        const artistList = document.getElementById("artistList");
+
+        searchInput.addEventListener("input", function () {
+        const searchTerm = this.value;
+
+        fetch(`search-artists.php?q=${encodeURIComponent(searchTerm)}`)
+        .then(response => response.json())
+        .then(data => {
+        artistList.innerHTML = ""; // مسح النتائج السابقة
+
+        data.forEach(artist => {
+        const card = document.createElement("li");
+        card.className = "card";
+
+        card.innerHTML = `
+                        <div class="card__background" style="background-image: url('${artist.image}');"></div>
+                        <div class="card__content">
+                            <span class="card__category">${artist.category}</span>
+                            <h2 class="card__heading">${artist.name}</h2>
+                        </div>
+                    `;
+        artistList.appendChild(card);
+    });
+
+        if (data.length === 0) {
+        artistList.innerHTML = "<p style='text-align:center;'>لا يوجد نتائج.</p>";
+    }
+    });
+    });
+
+
+</script>
+
+</body>
+</html>

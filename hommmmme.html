@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الرئيسية | أرشيف الفن الفلسطيني</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Rakkas', cursive;
+            margin: 0;
+            padding: 0;
+            background-color: #3B141C;
+            overflow-x: hidden;
+            direction: rtl;
+            text-align: right;
+        }
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            justify-content: flex-start; /* ✅ خليها flex-start */
+            align-items: center;
+            padding-right: 60px;  /* ✅ padding من اليمين */
+            color: #E7E4D8;
+            direction: rtl;       /* ✅ يخلي الاتجاه من اليمين لليسار */
+            text-align: right;    /* ✅ محاذاة النص */
+        }
+
+
+        .hero::before {
+            content: "";
+            background-image: url("images/nuha.jpeg");
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            animation: zoomPan 30s ease-in-out infinite alternate;
+            filter: blur(1px);
+            opacity: 0.9;
+            position: absolute;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 2;
+            pointer-events: none;
+            background: linear-gradient(to right,
+            rgba(59, 20, 28, 0.9) 0%,
+            rgba(59, 20, 28, 0.2) 20%,
+            rgba(59, 20, 28, 0) 50%,
+            rgba(59, 20, 28, 0.2) 80%,
+            rgba(59, 20, 28, 0.9) 100%);
+        }
+
+        .hero-text {
+            position: relative;
+            z-index: 3;
+            max-width: 500px;
+            direction: rtl;
+            text-align: right;
+            padding: 60px 0 60px 60px; /* ✅ top right bottom left */
+        }
+
+
+        @keyframes zoomPan {
+            0% { transform: scale(1) translate(0, 0); }
+            100% { transform: scale(1.05) translate(2%, 2%); }
+        }
+
+
+
+
+        .hero-text h1 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .hero-text h2.main-title {
+            font-size: 42px;
+            color: #FDF7E7;
+            margin: 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #E7E4D8;
+        }
+
+        .hero-text p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: transparent;
+            border: 2px solid #E7E4D8;
+            color: #E7E4D8;
+            font-size: 18px;
+            border-radius: 25px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #E7E4D8;
+            color: #3B141C;
+        }
+
+        footer {
+            background-color: rgba(59, 20, 28, 0.8);
+            padding: 1rem;
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+
+        footer ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        footer a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .hero-text {
+                max-width: 100%;
+                padding: 30px;
+            }
+
+            .hero-text h1 {
+                font-size: 18px;
+            }
+
+            .hero-text p {
+                font-size: 16px;
+            }
+
+            .hero-text h2.main-title {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2 class="main-title">أرشيف الفن الفلسطيني</h2>
+        <h1>الفن الفلسطيني، مرآة التاريخ والهوية</h1>
+        <p>اكتشف الثقافة والفن الشعبي الفلسطيني من خلال هذه المنصة.</p>
+        <a href="signup.html" class="btn">تسجيل الدخول</a>
+    </div>
+</section>
+
+<footer>
+    <div style="max-width: 1200px; margin: auto; display: flex; justify-content: space-between; flex-wrap: wrap; padding: 0 20px; direction: rtl; text-align: right;">
+        <div style="flex: 1; min-width: 200px; margin-bottom: 20px;">
+            <ul>
+                <li><a href="hommmmme.html">الرئيسية</a></li>
+                <li><a href="contactus.php">اتصل بنا</a></li>
+            </ul>
+        </div>
+        <div style="flex: 1; min-width: 250px; margin-bottom: 20px;">
+            <h3>تواصل معنا</h3>
+            <p>📧 البريد الإلكتروني: nuha@gmail.com</p>
+            <p>📞 الهاتف: 0566195195</p>
+            <p>📍 العنوان: نابلس، فلسطين</p>
+        </div>
+    </div>
+    <div style="text-align: center; margin-top: 30px; font-size: 14px; color: #aaa;">
+        © 2025 جميع الحقوق محفوظة - أرشيف الفن الفلسطيني
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>الفسيفساء الفلسطينية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet" />
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Rakkas', cursive;
+            background-color: #E7E4D8;
+            color: #222;
+        }
+
+        .hero {
+            position: relative;
+            background-image: url('images/ph.jpg'); /* ضع صورتك هنا */
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            color: #E7E4D8;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            text-align: right;
+            padding: 0 40px;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0; right: 0; bottom: 0; left: 0;
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 600px;
+        }
+
+        .hero-content h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .hero-content p {
+            font-size: 30px;
+            margin-top: 0;
+        }
+
+        .section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+            line-height: 1.8;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- قسم البداية بصورة وعنوان -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>الفخار الفلسطيني</h1>
+        <p>فن أصيل يُخلّد التاريخ على الحجارة</p>
+    </div>
+</section>
+
+<!-- قسم نصي للتعريف -->
+<div class="section">
+    <h2> عن الفخار</h2>
+    <p>
+        تعتبر صناعة الفخار في فلسطين من أقدم المصنوعات الشعبية؛ إذ يعود تاريخ نشأتها إلى القرن الرابع قبل الميلاد، حيث يشير إلى ذلك المؤرخ الفلسطيني مصطفى مراد الدباغ، في كتابه النفيس بلادنا فلسطين: "وقد استعمل الفلسطينيون القدماء الأواني الفخارية في تخزين الأطعمة من زيت ولبن ومربى وسمن، لا بل كانت تستخدم للطبخ وتقديم الطعام.
+        وقد أصبحت هذه الحرفة التراثية متوارثة بين العائلات، وتعتبر مدينة غزة من أوائل المدن الفلسطينية التي قامت بصناعة الفخار، وتبعتها مدينة الخليل ثم مدينة طولكرم، ففي مدينة غزة سمي حي كامل بحي الفواخير، وفي مدينة الخليل سميت عائلة باسم هذه الحرفة وهي عائلة الفاخوري، حيث توارثت هذه الحرفة أبا عن جد" .    </p>
+</div>
+<div class="section">
+    <h2 style="text-align: center;"> مراحل صناعة الفخار</h2>
+    <div style="display: flex; flex-direction: column; gap: 40px; max-width: 1000px; margin: auto;">
+
+        <!-- المرحلة 1 -->
+        <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+            <img src="images/sr.png" alt="تحضير الطين" style="width: 300px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
+            <div style="flex: 1;">
+                <h3 style="color:#3B141C">تحضير الطين</h3>
+                <p>يُخلط الطين بالماء ويُترك ليتخمر، ثم يُعجن ليصبح قابلاً للتشكيل.</p>
+            </div>
+        </div>
+
+        <!-- المرحلة 2 -->
+        <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap; flex-direction: row-reverse;">
+            <img src="images/sss.png" alt="تشكيل الطين" style="width: 300px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
+            <div style="flex: 1;">
+                <h3 style="color:#3B141C">التشكيل</h3>
+                <p>يُشكّل الطين على دولاب يدوي أو كهربائي حسب الشكل المطلوب.</p>
+            </div>
+        </div>
+
+        <!-- المرحلة 3 -->
+        <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+            <img src="images/ty.png" alt="تجفيف الفخار" style="width: 300px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
+            <div style="flex: 1;">
+                <h3 style="color:#3B141C">التجفيف</h3>
+                <p>تعرض الأواني الفخارية في الهواء حتى
+                    تجف. </p>
+            </div>
+        </div>
+
+        <!-- المرحلة 4 -->
+        <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap; flex-direction: row-reverse;">
+            <img src="images/hhh.png" alt="حرق الفخار" style="width: 300px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
+            <div style="flex: 1;">
+                <h3 style="color:#3B141C">الحرق</h3>
+
+                <p>تُحرق القطع في أفران خاصة بدرجات حرارة عالية تصل إلى 900 درجة مئوية.</p>
+            </div>
+        </div>
+
+        <!-- المرحلة 5 -->
+        <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+            <img src="images/tasweq.png" alt="التسويق" style="width: 300px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
+            <div style="flex: 1;">
+                <h3 style="color:#3B141C">التسويق</h3>
+                <p>بعد الانتهاء من إنتاج الفخار، تُعرض القطع في الأسواق والمعارض أو تُباع عبر الإنترنت لدعم الحرفيين وزيادة الانتشار.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+</body>
+</html>

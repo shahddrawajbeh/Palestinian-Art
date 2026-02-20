@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>الفن التشكيلي الفلسطيني</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet" />
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Rakkas', cursive;
+            background-color: #E7E4D8;
+            color: #222;
+        }
+
+        .hero {
+            position: relative;
+            background-image: url('images/fan1.jpg'); /* ضع صورتك هنا */
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            color: #E7E4D8;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            text-align: right;
+            padding: 0 40px;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0; right: 0; bottom: 0; left: 0;
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 600px;
+        }
+
+        .hero-content h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .hero-content p {
+            font-size: 30px;
+            margin-top: 0;
+        }
+
+        .section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+            line-height: 1.8;
+            font-size: 24px;
+        }
+
+        ul {
+            font-size: 22px;
+            line-height: 2;
+        }
+
+        .section img {
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+<!-- قسم البداية بصورة وعنوان -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>الفن التشكيلي الفلسطيني</h1>
+        <p>ريشة تُجسد الوطن، وألوان تنبض بالحرية</p>
+    </div>
+</section>
+
+<!-- قسم تعريفي عن الفن التشكيلي -->
+<div class="section">
+    <h2>ما هو الفن التشكيلي؟</h2>
+    <p>
+        الفن التشكيلي الفلسطيني هو أحد أشكال التعبير الفني الذي يعكس الواقع السياسي والاجتماعي والتراثي للشعب الفلسطيني، باستخدام الرسم والنحت والخط والتصوير. يدمج الفنانون التشكيليون بين الرموز الوطنية والعناصر التراثية ليُظهروا قضيتهم للعالم.
+    </p>
+</div>
+
+<!-- قسم عن المدارس والاتجاهات -->
+<div class="section">
+    <h2 style="text-align: center;">مدارس واتجاهات الفن التشكيلي الفلسطيني</h2>
+    <ul>
+        <li><strong>الواقعية:</strong> تجسد المعاناة اليومية للشعب.</li>
+        <li><strong>التجريدية:</strong> رموز وألوان تعبر عن مفاهيم الحرية والهوية.</li>
+        <li><strong>الرمزية:</strong> استخدام الرموز كالمفتاح، الزيتون، والحنظلة.</li>
+    </ul>
+</div>
+
+<!-- قسم عن أشهر الفنانين التشكيليين -->
+<div class="section">
+    <h2>فنانين فلسطينيين بارزين</h2>
+    <ul>
+        <li><strong>إسماعيل شموط</strong> - أحد رواد الفن الوطني الفلسطيني.</li>
+        <li><strong>تمام الأكحل</strong> - فنانة نقلت التراث والمرأة الفلسطينية بريشتها.</li>
+        <li><strong>نبيل عناني</strong> - استخدم الألوان الزاهية لتجسيد الأرض والحياة.</li>
+    </ul>
+</div>
+
+<!-- قسم المعرض الفني -->
+<div class="section">
+    <h2 style="text-align: center;">معرض أعمال فنية</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+        <img src="images/shahd.jpg" style="width: 300px;" alt="لوحة 1" />
+        <img src="images/shahd2.jpg" style="width: 300px;" alt="لوحة 2" />
+        <img src="images/shahd3.jpg" style="width: 300px;" alt="لوحة 3" />
+    </div>
+</div>
+
+</body>
+</html>

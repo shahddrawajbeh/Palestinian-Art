@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>فن التطريز الفلسطيني</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Rakkas', cursive;
+            background-color: #E7E4D8;
+            color: #222;
+        }
+
+        .hero {
+            position: relative;
+            background-image: url('images/lk.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            color: #E7E4D8;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            text-align: right;
+            padding: 0 40px;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0; right: 0; bottom: 0; left: 0;
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 600px;
+        }
+
+        .hero-content h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .hero-content p {
+            font-size: 30px;
+            margin-top: 0;
+        }
+
+        .section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        /* تعديل الـ slider */
+        .slider-container {
+            position: relative;
+            width: 70%; /* تصغير عرض الـ slider */
+            margin: auto;
+            overflow: hidden;
+            border-radius: 10px; /* إضافة حواف دائرية */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* إضافة ظل */
+        }
+
+        .slider {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .slide {
+            min-width: 100%; /* تصغير حجم الصورة ليملأ العرض */
+            transition: opacity 1s ease;
+        }
+
+        .slide img {
+            width: 100%; /* ملء الصورة للعرض الكامل */
+            height: 400px; /* تحديد ارتفاع ثابت للصور */
+            object-fit: cover; /* تعديل الشكل لتغطية المساحة بالكامل */
+            border-radius: 10px; /* إضافة حواف دائرية للصورة */
+        }
+
+        /* أزرار التنقل */
+        .prev, .next {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(0, 0, 0, 0.6);
+            color: white;
+            border: none;
+            font-size: 30px;
+            padding: 10px;
+            cursor: pointer;
+            z-index: 10;
+            border-radius: 50%;
+            transition: background-color 0.3s;
+        }
+
+        .prev {
+            left: 10px;
+        }
+
+        .next {
+            right: 10px;
+        }
+
+        /* تغيير اللون عند التمرير */
+        .prev:hover, .next:hover {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+        .swiper {
+            padding: 40px 20px;
+            direction: rtl;
+        }
+        .swiper-slide img {
+            max-height: 180px;
+            object-fit: cover;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+
+    </style>
+</head>
+<body>
+
+<!-- قسم الصورة الخلفية والنص -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>التطريز الفلسطيني</h1>
+        <p>إرث وطني غني ومتنوع</p>
+    </div>
+</section>
+
+<!-- محتوى إضافي -->
+<div class="section">
+    <h2>عن التطريز</h2>
+    <p style="font-size: 25px;">
+        التطريز الفلسطيني هو فن الزخرفة على القماش باستخدام الإبرة والخيط، ويعود تاريخه إلى القرن التاسع عشر في فلسطين. كان يُستخدم لتزيين ملابس النساء القرويات والبدويات، بما في ذلك الثوب والعباءة وغطاء الرأس والسروال، مع تطور الأنماط من منطقة لأخرى.
+        في القرن التاسع عشر وبداية القرن العشرين، كان التطريز يتم باستخدام خيوط الحرير والذهب والفضة على أقمشة محلية. ومع قدوم فترة الانتداب البريطاني، تم إدخال الأقمشة المستوردة مثل القطن والحرير، مما أثّر على أنماط التطريز.
+
+        خلال النكبة في 1948، تغيّرت ممارسات التطريز نتيجة للضائقة الاقتصادية، وقد ظهرت أنماط جديدة مثل "الثوب الجديد" الذي مزج الرسومات الفلسطينية والأوروبية، مما حول التطريز من ممارسات محلية إلى رمز للهوية الوطنية الفلسطينية. في التسعينيات، برز "ثوب الانتفاضة" الذي كان مزيناً بالخارطة الفلسطينية أو علم فلسطين.
+        اليوم، تطوّرت صناعة التطريز وأصبح منتجًا يتم تسليعه، حيث يُباع في الأسواق ويعبر عن التضامن مع القضية الفلسطينية.
+    </p>
+</div>
+
+
+
+<!-- قسم الـ Slider لصور التطريز -->
+<div class="slider-container">
+    <div class="slider">
+        <div class="slide">
+            <img src="images/22.jpg" alt="صورة 1">
+        </div>
+        <div class="slide">
+            <img src="images/23.jpg" alt="صورة 2">
+        </div>
+        <div class="slide">
+            <img src="images/24.jpg" alt="صورة 3">
+        </div>
+        <div class="slide">
+            <img src="images/25.jpg" alt="صورة 3">
+        </div>
+        <div class="slide">
+            <img src="images/26.jpg" alt="صورة 3">
+        </div>
+        <div class="slide">
+            <img src="images/27.jpg" alt="صورة 3">
+        </div>
+        <div class="slide">
+            <img src="images/28%20(2).jpg" alt="صورة 3">
+        </div>
+        <div class="slide">
+            <img src="images/29%20(2).jpg" alt="صورة 3">
+        </div>
+        <div class="slide">
+            <img src="images/30%20(2).jpg" alt="صورة 3">
+        </div>
+        <div class="slide">
+            <img src="images/33%20(2).jpg" alt="صورة 3">
+
+        </div>
+        <div class="slide">
+            <img src="images/34.jpg" alt="صورة 3">
+        </div>
+    </div>
+    <!-- أزرار التنقل -->
+    <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+    <button class="next" onclick="changeSlide(1)">&#10095;</button>
+
+
+</div>
+<section class="section">
+    <h2 style="text-align: center;">أنواع الغرزات الفلسطينية</h2>
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+            <!-- غرزة الفلاحي -->
+            <div class="swiper-slide" style="text-align: center;">
+                <img src="images/falah.jpg" alt="غرزة الفلاحي" style="width: 100%; border-radius: 8px;" />
+                <h3>غرزة الفلاحي</h3>
+                <p>تمتاز بتنوعها وتُستخدم لتصاميم معقدة. اشتهرت بها رام الله.</p>
+            </div>
+
+            <!-- غرزة الصليب -->
+            <div class="swiper-slide" style="text-align: center;">
+                <img src="images/cross.jpg" alt="غرزة الصليب" style="width: 100%; border-radius: 8px;" />
+                <h3>غرزة الصليب</h3>
+                <p>الأكثر شهرة، تُستخدم لرسم الأشكال الهندسية.</p>
+            </div>
+
+            <!-- غرزة السلسلة -->
+            <div class="swiper-slide" style="text-align: center;">
+                <img src="images/selsela.jpg" alt="غرزة السلسلة" style="width: 100%; border-radius: 8px;" />
+                <h3>غرزة السلسلة</h3>
+                <p>تشبه السلسلة، تُبرز التفاصيل الدقيقة.</p>
+            </div>
+
+            <!-- غرزة السراجة -->
+            <div class="swiper-slide" style="text-align: center;">
+                <img src="images/saraja.jpg" alt="غرزة السراجة" style="width: 100%; border-radius: 8px;" />
+                <h3>غرزة السراجة</h3>
+                <p>تُستخدم لخطوط متقطعة، وهي غرزة أساسية.</p>
+            </div>
+
+            <!-- غرزة التحريري -->
+            <div class="swiper-slide" style="text-align: center;">
+                <img src="images/tah.png" alt="غرزة التحريري" style="width: 100%; border-radius: 8px;" />
+                <h3>غرزة التحريري</h3>
+                <p>لملابس المناسبات، اشتهرت بها بيت لحم.</p>
+            </div>
+
+            <!-- غرزة الساتان -->
+            <div class="swiper-slide" style="text-align: center;">
+                <img src="images/satan.webp" alt="غرزة الساتان" style="width: 100%; border-radius: 8px;" />
+                <h3>غرزة الساتان</h3>
+                <p>سلسلة غرز مستقيمة تُملأ بها المساحات.</p>
+            </div>
+
+        </div>
+
+        <!-- أزرار التنقل -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+    </div>
+</section>
+
+<div class="section">
+    <h2>الأثواب الفلسطينية حسب المدن</h2>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px;">
+        <!-- ثوب القدس -->
+        <div style="width: 250px; text-align: center;">
+            <img src="images/jer.webp" alt="ثوب القدس" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
+            <h3>ثوب القدس</h3>
+            <p>يتميز بثوب "التحريرة" الأسود المطرز بخيوط حمراء وذهبية، مع تطريزات دقيقة على الصدر والأكمام، ويعكس المكانة الاجتماعية للمرأة المقدسية.</p>
+        </div>
+
+        <!-- ثوب بيت لحم -->
+        <div style="width: 250px; text-align: center;">
+            <img src="images/bet.webp" alt="ثوب بيت لحم" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
+            <h3>ثوب بيت لحم</h3>
+            <p>يعرف بثوب "الملكة"، يتميز بتطريزات غنية بخيوط الذهب والفضة، وكان يُرتدى في المناسبات الخاصة والأعراس.</p>
+        </div>
+
+        <!-- ثوب الخليل -->
+        <div style="width: 250px; text-align: center;">
+            <img src="images/hebron.jpg" alt="ثوب الخليل" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
+            <h3>ثوب الخليل</h3>
+            <p>يتميز بلونه الأبيض وتطريزاته البسيطة التي تعكس الطابع الريفي، مع استخدام أشكال عنقود العنب في الزخرفة.</p>
+        </div>
+
+        <!-- ثوب رام الله -->
+        <div style="width: 250px; text-align: center;">
+            <img src="images/ramallah.webp" alt="ثوب رام الله" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
+            <h3>ثوب رام الله</h3>
+            <p>يتميز بألوانه الزاهية وتطريزاته الدقيقة، مع استخدام خيوط حريرية بألوان متعددة تعكس الأناقة والأنوثة.</p>
+        </div>
+
+        <!-- ثوب يافا -->
+        <div style="width: 250px; text-align: center;">
+            <img src="images/yafa.webp" alt="ثوب يافا" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
+            <h3>ثوب يافا</h3>
+            <p>يتميز بتطريزاته البحرية وألوانه المستوحاة من البحر، مع استخدام أشكال نجم البحر والأمواج في الزخرفة.</p>
+        </div>
+
+        <!-- ثوب غزة -->
+        <div style="width: 250px; text-align: center;">
+            <img src="images/gaza.jpg" alt="ثوب غزة" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
+            <h3>ثوب غزة</h3>
+            <p>يتميز بلونه الأسود وتطريزاته الكثيفة باللون الأحمر، مع استخدام أشكال هندسية وزخارف نباتية تعكس التراث الغزي.</p>
+        </div>
+
+        <!-- ثوب النقب -->
+        <div style="width: 250px; text-align: center;">
+            <img src="images/naqab.webp" alt="ثوب النقب" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
+            <h3>ثوب النقب</h3>
+            <p>يتميز بتصميمه البدوي الواسع وتطريزاته البسيطة، مع استخدام ألوان ترابية تعكس البيئة الصحراوية.</p>
+        </div>
+
+        <!-- ثوب جنين ونابلس -->
+        <div style="width: 250px; text-align: center;">
+            <img src="images/nablus.webp" alt="ثوب جنين ونابلس" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
+            <h3>ثوب جنين ونابلس</h3>
+            <p>يتميز بتطريزاته المتنوعة التي تجمع بين الأشكال الهندسية والنباتية، مع استخدام ألوان متعددة تعكس التنوع الثقافي في المنطقة.</p>
+        </div>
+    </div>
+</div>
+
+<div class="section" style="text-align: center;">
+    <h2>شاهد الفيديو</h2>
+    <a href="https://www.youtube.com/shorts/RD8jOLEikgk" target="_blank" style="display: inline-block; background-color: #3B141C; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-size: 18px;">
+        ▶️ مشاهدة فيديو قصير عن التطريز
+    </a>
+</div>
+<!-- 5. معلومات فنية -->
+<!-- 5. معلومات فنية -->
+
+
+
+
+
+
+<script>
+    let slideIndex = 0;
+    let slides = document.querySelectorAll('.slide');
+
+    function showSlides() {
+        slides.forEach(slide => slide.style.display = 'none');
+        slideIndex++;
+        if (slideIndex > slides.length) { slideIndex = 1; }
+        slides[slideIndex - 1].style.display = 'block';
+    }
+
+    function changeSlide(n) {
+        slideIndex += n;
+        if (slideIndex > slides.length) { slideIndex = 1; }
+        if (slideIndex < 1) { slideIndex = slides.length; }
+        showSlides();
+    }
+
+    showSlides();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+    var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        loop: true,
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+        breakpoints: {
+            768: {
+                slidesPerView: 2,
+            },
+            1024: {
+                slidesPerView: 3,
+            }
+        }
+    });
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>كامل المغني</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Rakkas', cursive;
+            background-color: #E7E4D8;
+            color: #111;
+        }
+
+        /* شريط التنقل */
+        nav {
+            background-color: white;
+            position: relative;
+            top: 0;
+            right: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 10px 30px;
+            display: flex;
+            justify-content: flex-end;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #3B141C;
+            font-size: 20px;
+            position: relative;
+        }
+
+        nav ul li a::after {
+            content: "";
+            position: absolute;
+            bottom: -5px;
+            right: 0;
+            width: 0;
+            height: 2px;
+            background-color: #3B141C;
+            transition: 0.3s ease;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+            left: 0;
+        }
+
+
+
+
+        /* تنسيق الزر */
+        #toggleView {
+            background-color: #3B141C;
+            color: #fff;
+            border: none;
+            padding: 4px 16px;  /* تقليل الحجم */
+            font-size: 14px;  /* حجم الخط أصغر */
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        #toggleView:hover {
+            background-color: #5a2a3d;  /* تأثير التمرير */
+        }
+
+
+
+
+
+
+
+
+
+
+        header {
+            background: url('images/new/kamel/gg.jpg') center/cover no-repeat;
+            height: 100vh;
+            position: relative;
+        }
+
+        .header-text {
+            position: absolute;
+            top: 40px;
+            right: 40px;
+            color: #E7E4D8;
+            font-size: 80px;
+            font-family: 'Rakkas', cursive;
+        }
+
+
+        header h1 {
+            color: white;
+            font-size: 60px;
+            background-color: rgba(0,0,0,0.5);
+            padding: 20px 40px;
+            border-radius: 10px;
+        }
+
+        section {
+            padding: 80px 40px 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #3B141C;
+        }
+
+        .about, .exhibition {
+            font-size: 20px;
+            line-height: 1.8;
+        }
+
+        .exhibition-images {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .exhibition-images img {
+            width: 100%;
+            max-width: 48%;
+            border-radius: 10px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 36px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: flex-end;
+            }
+
+            .exhibition-images img {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#about">عن الفنان</a></li>
+        <li><a href="#gallery">الأعمال الفنية</a></li>
+        <li><a href="#contact">تواصل</a></li>
+    </ul>
+</nav>
+
+<header>
+    <div class="header-text">كامل المغني</div>
+</header>
+
+
+<section id="about">
+    <h2 class="section-title">نبذة عن الفنان</h2>
+    <p class="about">
+        كامل المغني فنان فلسطيني من مواليد الشجاعية في غزة، حصل على بكالوريوس ديكور من جامعة الأسكندرية عام 1966 وهو من المؤسسين لرابطة الفنانين التشكيليين في فلسطين كما ساهم في تأسيس جمعية الفنانين التشكيليين في قطاع غزة، من المنتمين إلى صفوف الثورة الفلسطينية، توفي في يوم الاربعاء 5 آذار 2008 عن عمر يناير 64 سنة.
+    </p>
+</section>
+
+
+
+<section id="gallery">
+    <h2 class="section-title">الأعمال الفنية</h2>
+    <div class="gallery">
+        <button id="toggleView">عرض شرائح</button>
+        <img src="images/new/kamel/1.jpg" alt="عمل 1">
+        <img src="images/new/kamel/2.jpg" alt="عمل 2">
+        <img src="images/new/kamel/3.jpg" alt="عمل 3">
+        <img src="images/new/kamel/4.jpg" alt="عمل 4">
+        <img src="images/new/kamel/5.jpg" alt="عمل5">
+        <img src="images/new/kamel/6.jpg" alt="عمل2">
+        <img src="images/new/kamel/7.jpg" alt="عمل 6">
+        <img src="images/new/kamel/8.jpg" alt="عمل 4">
+        <img src="images/new/kamel/9.jpg" alt="عمل 4">
+        <img src="images/new/kamel/10.jpg" alt="عمل 4">
+        <img src="images/new/kamel/11.jpg" alt="عمل 4">
+        <img src="images/new/kamel/12.jpg" alt="عمل 4">
+        <img src="images/new/kamel/13.jpg" alt="عمل 4">
+        <img src="images/new/kamel/14.jpg" alt="عمل 4">
+        <img src="images/new/kamel/15.jpg" alt="عمل 4">
+        <img src="images/new/kamel/16.jpg" alt="عمل 4">
+        <img src="images/new/kamel/17.jpg" alt="عمل 4">
+        <img src="images/new/kamel/18.jpg" alt="عمل 4">
+        <img src="images/new/kamel/19.jpg" alt="عمل 4">
+        <img src="images/new/kamel/20.jpg" alt="عمل 4">
+        <img src="images/new/kamel/21.jpg" alt="عمل 4">
+        <img src="images/new/kamel/22.jpg" alt="عمل 4">
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">للتواصل</h2>
+    <p>راسلنا عبر البريد الإلكتروني: info@shammout.com</p>
+</section>
+
+
+<!-- Place this at the bottom, before closing </body> -->
+<script>
+    document.getElementById('toggleView').addEventListener('click', function() {
+        window.location.href = 'showingkamel.html'; // هنا تضع رابط الصفحة الجديدة
+    });
+</script>
+</body>
+</html>
